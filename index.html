@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지구물리 연구실 - Geophysics Laboratory</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Geophysics Research Lab</h2>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#members" class="nav-link">Members</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Geophysics Research Laboratory</h1>
+                <p class="hero-subtitle">지구의 비밀을 탐구하는 연구실</p>
+                <p class="hero-description">
+                    우리 연구실은 지진학, 지구물리 탐사, 지구 내부 구조 연구를 통해
+                    지구과학의 발전과 자연재해 예측에 기여하고 있습니다.
+                </p>
+                <a href="#research" class="btn btn-primary">연구 분야 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section">
+        <div class="container">
+            <h2 class="section-title">Research Areas</h2>
+            <div class="research-grid">
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Seismology</h3>
+                    <p>지진파 분석 및 지진 활동 모니터링, 지진 예측 연구</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Geophysical Exploration</h3>
+                    <p>중력, 자력, 전기 탐사를 통한 지하 구조 규명</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Earth's Interior Structure</h3>
+                    <p>지구 내부 구조 분석 및 판구조론 연구</p>
+                </div>
+                <div class="research-card">
+                    <div class="research-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Marine Geophysics</h3>
+                    <p>해양 지질 구조 및 해저 자원 탐사 연구</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Members Section -->
+    <section id="members" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">Members</h2>
+            
+            <!-- Professor -->
+            <div class="professor-section">
+                <div class="member-card professor-card">
+                    <div class="member-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="member-info">
+                        <h3>홍길동 교수</h3>
+                        <p class="member-role">Principal Investigator</p>
+                        <p class="member-bio">
+                            지구물리학 및 지진학 분야 전문가로 20년 이상의 연구 경력을 보유하고 있습니다.
+                        </p>
+                        <div class="member-contact">
+                            <a href="mailto:professor@university.ac.kr"><i class="fas fa-envelope"></i> professor@university.ac.kr</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Graduate Students -->
+            <h3 class="subsection-title">Graduate Students</h3>
+            <div class="members-grid">
+                <div class="member-card">
+                    <div class="member-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="member-info">
+                        <h4>김철수</h4>
+                        <p class="member-role">Ph.D. Candidate</p>
+                        <p class="member-research">Seismology, Earthquake Analysis</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <div class="member-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="member-info">
+                        <h4>이영희</h4>
+                        <p class="member-role">Ph.D. Candidate</p>
+                        <p class="member-research">Geophysical Exploration</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <div class="member-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="member-info">
+                        <h4>박민수</h4>
+                        <p class="member-role">Master's Student</p>
+                        <p class="member-research">Marine Geophysics</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <div class="member-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="member-info">
+                        <h4>최지은</h4>
+                        <p class="member-role">Master's Student</p>
+                        <p class="member-research">Earth Structure Analysis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="publications-list">
+                <div class="publication-item">
+                    <h4>Seismic Wave Analysis for Earthquake Early Warning Systems</h4>
+                    <p class="publication-authors">홍길동, 김철수, 이영희</p>
+                    <p class="publication-venue">Journal of Geophysical Research: Solid Earth, 2024</p>
+                    <a href="#" class="publication-link">PDF</a>
+                </div>
+                <div class="publication-item">
+                    <h4>3D Subsurface Imaging Using Gravity and Magnetic Data</h4>
+                    <p class="publication-authors">홍길동, 이영희</p>
+                    <p class="publication-venue">Geophysical Prospecting, 2024</p>
+                    <a href="#" class="publication-link">PDF</a>
+                </div>
+                <div class="publication-item">
+                    <h4>Marine Geophysical Survey of the East Sea Continental Shelf</h4>
+                    <p class="publication-authors">홍길동, 박민수, 최지은</p>
+                    <p class="publication-venue">Marine Geology, 2023</p>
+                    <a href="#" class="publication-link">PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-gray">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>울산광역시 중구 종가로 15<br>자연과학대학 304호</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+82-52-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>geolab@university.ac.kr</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Map View</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Geophysics Research Laboratory. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
